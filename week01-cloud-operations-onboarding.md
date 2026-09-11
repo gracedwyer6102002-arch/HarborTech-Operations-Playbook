@@ -23,10 +23,13 @@ The software-defined cloud infrastructure still depends on account, region, perm
 ## Evidence Reviewed
 Document the evidence you reviewed, such as:
 - AWS Academy access
+  It was easy access. I was emailed a link to access my AWS account. I created my account on the AWS Academy website and from there I was able to access the academy. 
   
 - Learner Lab access
-  
+  After getting access into AWS Academy Canvas I was able to see my two courses. One of them being the Learner Lab. I was able to click in and access the virtual environment very easily. 
+
 - Permitted Region
+  Permitted region 
   
 - IAM restrictions
   
